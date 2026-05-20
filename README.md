@@ -42,6 +42,23 @@ cp settings.local.json.example settings.local.json
 
 `settings.local.json` is gitignored. The bootstrap and sync scripts automatically merge it into the rendered `~/.claude/settings.json`.
 
+## MCP servers
+
+Add local MCP servers to `settings.local.json` under `mcpServers` — they'll be merged into `~/.claude/settings.json` on bootstrap/sync:
+
+```json
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/you/projects"]
+    }
+  }
+}
+```
+
+See the [MCP server registry](https://github.com/modelcontextprotocol/servers) for available servers.
+
 ## Staying in sync
 
 After pulling changes on an existing machine:
