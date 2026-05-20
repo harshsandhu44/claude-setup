@@ -73,7 +73,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash /Users/harsh.sandhu/.claude/statusline.py",
+    "command": "bash $HOME/.claude/scripts/statusline.sh",
     "padding": 0
   },
   "effortLevel": "high",
