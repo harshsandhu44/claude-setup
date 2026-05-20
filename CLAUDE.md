@@ -68,3 +68,23 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 ---
 
 **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
+
+## 5. Skills to Invoke
+
+Use these skills proactively — don't wait to be asked.
+
+| When | Skill |
+|------|-------|
+| Starting any feature or bug fix | `/tdd` — write failing tests first, then make them pass |
+| Committing changes | `/commit` — runs lint/format before committing with conventional message |
+| After a large implementation | `/simplify` — reviews for over-engineering and scope creep |
+| End of a long or multi-step session | `/hand-off` — compacts context so the next session picks up cleanly |
+| Reviewing branch changes before PR | `/review` — checks conventions and whether work matches the original task |
+
+## 6. Session Management
+
+**Start of session:** If given a handoff doc, read it before doing anything else.
+
+**End of session:** If the work spanned multiple steps or is incomplete, run `/hand-off` to preserve context. Don't leave sessions open-ended — either finish the task or hand off explicitly.
+
+**Long sessions:** Quality drifts after ~1 hour of continuous work. If you notice drift (scope creep, over-abstraction, style mismatch), stop and run `/simplify` before continuing.

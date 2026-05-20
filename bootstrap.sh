@@ -76,6 +76,12 @@ render_settings() {
 do_symlink "$REPO_DIR/CLAUDE.md"  "$CLAUDE_DIR/CLAUDE.md"  "CLAUDE.md"
 do_symlink "$REPO_DIR/skills"     "$CLAUDE_DIR/skills"     "skills/"
 do_symlink "$REPO_DIR/scripts"    "$CLAUDE_DIR/scripts"    "scripts/"
+do_symlink "$REPO_DIR/hooks"      "$CLAUDE_DIR/hooks"      "hooks/"
 render_settings
+
+# Make hook scripts executable
+if ! $DRY_RUN; then
+  chmod +x "$REPO_DIR/hooks/"*.sh 2>/dev/null || true
+fi
 
 log "Done."
