@@ -112,6 +112,13 @@
     "command": "bash $HOME/.claude/scripts/statusline.sh",
     "padding": 0
   },
+
+  "enabledPlugins": {
+    "frontend-design@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "rust-analyzer-lsp@claude-plugins-official": true
+  },
   "effortLevel": "high",
   "preferredNotifChannel": "iterm2_with_bell",
   "voiceEnabled": true
